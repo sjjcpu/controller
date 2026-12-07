@@ -1,6 +1,6 @@
 /**
  * @file  global_data.c
- * @brief 8 个关节的结构体实例 + 运行状态
+ * @brief 7 个关节的结构体实例 + 运行状态
  *
  * 每个关节一个独立的 joint_t，全局只有这一份。
  * 指令由 Joint_Set*() 写入，反馈由 Joint_Update() 回填。
@@ -8,7 +8,7 @@
 #include "global_data.h"
 #include"../device/joint/joint.h"
 /* ============================================================
- *  8 个关节的结构体定义
+ *  7 个关节的结构体定义
  *
  *  字段含义（见 device/joint/joint.h）：
  *    target / vel / kp / kd / tor  —— 指令（可写）

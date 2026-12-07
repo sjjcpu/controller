@@ -253,6 +253,6 @@ openocd -f daplink\dap-h7.cfg ^
 
 | 仓库 / 目录 | 说明 |
 |---|---|
-| `robotic_arm` | 从臂（8 轴，串口接收位置帧做位置跟随） |
+| [sjjcpu/robotic_arm](https://github.com/sjjcpu/robotic_arm) | 从臂（7 轴 + 末端执行器，串口接收位置帧做位置跟随） |
 
 主从同步的帧格式在 `device/master_link/master_link.h`，从臂侧对应 `device/slave_link/`。
